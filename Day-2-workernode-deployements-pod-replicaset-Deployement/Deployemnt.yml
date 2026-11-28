@@ -9,7 +9,7 @@ metadata:
 # Specification section defines the desired state of the Deployment
 spec:
   # Number of pod replicas to maintain
-  replicas: 3
+  replicas: 5
   # Selector used to identify which pods this Deployment manages
   selector:
     # Labels that must match for pods to be managed by this Deployment
@@ -31,7 +31,7 @@ spec:
       # First container definition
       - name: nginx-container
         # Docker image to use for this container
-        image: nginx:latest
+        image: nginx
         # Ports exposed by this container
         ports:
         # Container listens on port 81
